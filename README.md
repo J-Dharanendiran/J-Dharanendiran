@@ -73,43 +73,30 @@
 <h2 align="center">👨‍💻 About Me</h2>
 
 <table>
-  <tr>
-    <td width="65%" valign="middle">
-
-I'm **Dharanendiran J**, an AI and Data Science graduate with hands-on experience building end-to-end machine learning systems and LLM-powered applications.
-
-I enjoy developing practical AI solutions, from processing raw data and training predictive models to building APIs and deploying complete applications.
-
-**A few things about me:**
-
-- 🎓 B.Tech in Artificial Intelligence and Data Science.
-- 💻 Experienced in building end-to-end ML applications.
-- 🤖 Exploring Generative AI, RAG pipelines and AI agents.
-- 🧠 Working with LangChain, LangGraph and locally hosted LLMs.
-- 🔍 Interested in semantic search, embeddings and vector databases.
-- 🚀 Focused on building practical, deployable AI systems.
-
-**My development philosophy:**
-
-Understand the problem → Build the solution → Evaluate the results → Deploy.
-
-    </td>
-
-    <td width="35%" align="center" valign="middle">
-      <img
-        src="https://github.com/J-Dharanendiran.png"
-        width="220"
-        alt="Dharanendiran J"
-      />
-      <br/><br/>
-      <b>Chennai, India 🇮🇳</b>
-      <br/>
-      <sub>AI & Machine Learning</sub>
-    </td>
-  </tr>
-</table>
-
+<tr>
+<td width="65%" valign="middle">
+<p>I'm <strong>Dharanendiran J</strong>, an AI and Data Science graduate with hands-on experience building end-to-end machine learning systems and LLM-powered applications.</p>
+<p>I enjoy developing practical AI solutions, from processing raw data and training predictive models to building APIs and deploying complete applications.</p>
+<p><strong>A few things about me:</strong></p>
+<ul>
+<li>🎓 B.Tech in Artificial Intelligence and Data Science.</li>
+<li>💻 Experienced in building end-to-end ML applications.</li>
+<li>🤖 Exploring Generative AI, RAG pipelines and AI agents.</li>
+<li>🧠 Working with LangChain, LangGraph and locally hosted LLMs.</li>
+<li>🔍 Interested in semantic search, embeddings and vector databases.</li>
+<li>🚀 Focused on building practical, deployable AI systems.</li>
+</ul>
+<p><strong>My development philosophy:</strong><br>Understand the problem → Build the solution → Evaluate the results → Deploy.</p>
+</td>
+<td width="35%" align="center" valign="middle">
+<img src="https://github.com/J-Dharanendiran.png" width="220" alt="Dharanendiran J"/>
+<br/><br/>
+<strong>Chennai, India 🇮🇳</strong>
 <br/>
+<sub>AI & Machine Learning</sub>
+</td>
+</tr>
+</table>
 
 <!-- ==================== EDUCATION ==================== -->
 
